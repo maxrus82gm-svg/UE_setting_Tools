@@ -28,5 +28,8 @@
 | ExponentialHeightFog_1.HeightFogComponent0 | fogInscatteringLuminance (линейный RGBA) | 0,200142; 0,372725; 0,40625; 1 | Принято владельцем, уточнено чтением |
 | VRPawn → Camera | bOverride_ColorSaturation | true | Применено, проверено после Compile |
 | VRPawn → Camera | colorSaturation (XYZW) | 1; 1; 1; 1,15 | Применено, ожидается оценка в шлеме |
+| Project Settings → Maps & Modes | Editor Startup Map / Game Default Map | /Game/00_VRTemplate/Maps/VRTemplateMap | Сохранено, проверено |
+| Project Settings → Maps & Modes | Global Default GameMode | /Game/00_VRTemplate/Blueprints/VRGameMode | Сохранено, проверено |
+| Project Settings → Enhanced Input | Default Mapping Contexts | IMC_Default (0), IMC_Hands (0), IMC_Menu (2); Add Immediately=false; Register With User Settings=false | Сохранено; управление и телепортация приняты владельцем |
 
 Свет, туман, остальные параметры облаков, постпроцесс, тени, AA, разрешение, производительность: после перезагрузки требуется актуальная сверка ранее изменённых параметров. Старые снимки не считать текущими. Числа интенсивности света в lux (Directional Light), множители и другие единицы брать из фактического режима UE. Заполнять краткими таблицами по мере запроса владельца. Объяснения не дублировать.
