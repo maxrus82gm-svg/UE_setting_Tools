@@ -33,6 +33,6 @@
 | Project Settings → Enhanced Input | Default Mapping Contexts | IMC_Default (0), IMC_Hands (0), IMC_Menu (2); Add Immediately=false; Register With User Settings=false | Сохранено; управление и телепортация приняты владельцем |
 | Minimap_Mat → Texture Sample | Texture / Sampler Type | /Game/00_VRTemplate/Widget/SC2D_Minimap_Tex / Linear Color | Сохранено, проверено |
 | SC2D_Minimap_Tex | Размер / sRGB / Compression Settings | 1920×1080 / false / TC_HDR | Сохранено, фон принят владельцем |
-| Menu → Widget | Relative Scale XYZ | 0.04 / 0.04 / 0.04 | Compile/readback; не сохранено помощником, VR-проверка ожидается |
+| Menu → Widget | Relative Scale XYZ | 0.04 / 0.04 / 0.04 | Compile/readback PASS; принято владельцем, Menu is_dirty=false |
 
 Свет, туман, остальные параметры облаков, постпроцесс, тени, AA, разрешение, производительность: после перезагрузки требуется актуальная сверка ранее изменённых параметров. Старые снимки не считать текущими. Числа интенсивности света в lux (Directional Light), множители и другие единицы брать из фактического режима UE. Заполнять краткими таблицами по мере запроса владельца. Объяснения не дублировать.
