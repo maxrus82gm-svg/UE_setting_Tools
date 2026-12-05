@@ -1,7 +1,7 @@
 # Конфигурация VR проекта
 
 Проект: Archaeopark VR · UE 5.8 · Desktop Forward/XR  
-Уровень: /Game/VRTemplate__/Maps/VRTemplateMap  
+Уровень: /Game/00_VRTemplate/Maps/VRTemplateMap  
 Последняя сверка: 05.12.2026.
 
 ## Правила
