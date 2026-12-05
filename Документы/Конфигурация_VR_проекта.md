@@ -20,7 +20,8 @@
 | Archaeopark_Sky_Dome | Mobility / Collision | Movable / NoCollision | В редакторе, проверено |
 | Archaeopark_Sky_Dome | Cast Shadow / Generate Overlap Events / Can Ever Affect Navigation | false / false / false | В редакторе, проверено |
 | M_Archaeopark_Sky | Shading Model / Two Sided / Is Sky / Blend Mode | Unlit / true / true / Opaque | Скомпилировано, проверено |
-| M_Archaeopark_Sky | SkyTexture | /Game/00_HDRI/sunflowers_puresky_8k | Применено, проверено; ожидается визуальная оценка |
+| M_Archaeopark_Sky | SkyTexture | /Game/00_HDRI/sunflowers_puresky_8k | Применено, облака видны; горизонт требует настройки |
 | M_Archaeopark_Sky | Multiply.constB | -1 | Применено |
+| ExponentialHeightFog_1.HeightFogComponent0 | bVisible | false | Временно, проверено; исходно true |
 
 Свет, туман, остальные параметры облаков, постпроцесс, тени, AA, разрешение, производительность: после перезагрузки требуется актуальная сверка ранее изменённых параметров. Старые снимки не считать текущими. Числа интенсивности света в lux (Directional Light), множители и другие единицы брать из фактического режима UE. Заполнять краткими таблицами по мере запроса владельца. Объяснения не дублировать.
