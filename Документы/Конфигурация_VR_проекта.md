@@ -12,9 +12,15 @@
 
 | Объект / компонент | Параметр | Значение | Статус |
 |---|---|---|---|
-| VRTemplateMap | CameraActor_1 / SceneCapture2D_1, количество | 0 / 0 | SAVED / READBACK |
-| Level Blueprint | Старый Event Tick смены дня/ночи | отсутствует | LEVEL CLEAN / READBACK |
-
-| VolumetricCloud_0.VolumetricCloudComponent | bVisible | false | READBACK |
+| VRTemplateMap | CameraActor_1 / SceneCapture2D_1, количество | 0 / 0 | Сохранено, проверено |
+| Level Blueprint | Старый Event Tick смены дня/ночи | отсутствует | Уровень без изменений, проверено |
+| VolumetricCloud_0.VolumetricCloudComponent | bVisible | false | Проверено |
+| Archaeopark_Sky_Dome | Центр, см | -6060; 11480; 0 | В редакторе, проверено |
+| Archaeopark_Sky_Dome | Масштаб | 30; 30; 30 | В редакторе, проверено |
+| Archaeopark_Sky_Dome | Mobility / Collision | Movable / NoCollision | В редакторе, проверено |
+| Archaeopark_Sky_Dome | Cast Shadow / Generate Overlap Events / Can Ever Affect Navigation | false / false / false | В редакторе, проверено |
+| M_Archaeopark_Sky | Shading Model / Two Sided / Is Sky / Blend Mode | Unlit / true / true / Opaque | Скомпилировано, проверено |
+| M_Archaeopark_Sky | SkyTexture | /Game/00_HDRI/Skies_2 | Временная, проверено |
+| M_Archaeopark_Sky | Multiply.constB | -1 | Применено |
 
 Свет, туман, остальные параметры облаков, постпроцесс, тени, AA, разрешение, производительность: после перезагрузки требуется актуальная сверка ранее изменённых параметров. Старые снимки не считать текущими. Числа интенсивности света в lux (Directional Light), множители и другие единицы брать из фактического режима UE. Заполнять краткими таблицами по мере запроса владельца. Объяснения не дублировать.
