@@ -1,0 +1,189 @@
+{
+  "project": "Archaeopark",
+  "engine": "5.8",
+  "level": "/Game/VRTemplate__/Maps/VRTemplateMap",
+  "status": "RESET READBACK PASS; VISUAL PENDING; NOT SAVED",
+  "sourceSnapshot": "Saved/LightingSnapshots/BeforeReset-20261205-154857.json",
+  "sourceSnapshotSha256": "BAE0BDEF358A47199FA97BDC4F8E5092DA823F2B18BB27E53D833E64E2841C63",
+  "sourceResetPlan": "Saved/LightingSnapshots/ResetPlan-20261205-154857.json",
+  "sourceResetPlanSha256": "2BF3ED7E7FE85A2789C22921FD52130257F5EC1FB23CD281C1EF103C7DCB6245",
+  "note": "Versioned copy of the exact changed property set; before is rollback target, target is verified reset value. PostProcessVolume was disabled, not cleared. Check current level and values before restoration. Do not modify unrelated properties. Full snapshot remains local. Visual acceptance and VR tests pending.",
+  "changes": [
+    {
+      "class": "DirectionalLightComponent",
+      "ref": {
+        "refPath": "/Game/VRTemplate__/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.DirectionalLight_1.LightComponent0"
+      },
+      "before": {
+        "shadowCascadeBiasDistribution": 0.08400099724531174,
+        "bEnableLightShaftOcclusion": true,
+        "occlusionMaskDarkness": 0.007600000128149986,
+        "dynamicShadowDistanceMovableLight": 25000,
+        "lightSourceAngle": 4,
+        "lightSourceSoftAngle": 1,
+        "temperature": 6000,
+        "bUseTemperature": true,
+        "specularScale": 0,
+        "contactShadowLength": 0.01095999963581562,
+        "contactShadowLengthInWS": true,
+        "contactShadowCastingIntensity": 0.36880001425743103,
+        "contactShadowNonCastingIntensity": 1,
+        "bEnableLightShaftBloom": true,
+        "bloomScale": 0.699999988079071,
+        "intensity": 20000,
+        "lightColor": {
+          "r": 1,
+          "g": 0.9921569228172302,
+          "b": 0.803921639919281,
+          "a": 1
+        },
+        "castStaticShadows": false,
+        "bAffectReflection": false,
+        "indirectLightingIntensity": 6,
+        "volumetricScatteringIntensity": 2
+      },
+      "target": {
+        "shadowCascadeBiasDistribution": 1,
+        "bEnableLightShaftOcclusion": false,
+        "occlusionMaskDarkness": 0.05000000074505806,
+        "dynamicShadowDistanceMovableLight": 40000,
+        "lightSourceAngle": 0.5357000231742859,
+        "lightSourceSoftAngle": 0,
+        "temperature": 6500,
+        "bUseTemperature": false,
+        "specularScale": 1,
+        "contactShadowLength": 0,
+        "contactShadowLengthInWS": false,
+        "contactShadowCastingIntensity": 1,
+        "contactShadowNonCastingIntensity": 0,
+        "bEnableLightShaftBloom": false,
+        "bloomScale": 0.20000000298023224,
+        "intensity": 10,
+        "lightColor": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        },
+        "castStaticShadows": true,
+        "bAffectReflection": true,
+        "indirectLightingIntensity": 1,
+        "volumetricScatteringIntensity": 1
+      }
+    },
+    {
+      "class": "SkyLightComponent",
+      "ref": {
+        "refPath": "/Game/VRTemplate__/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.SkyLight_0.SkyLightComponent0"
+      },
+      "before": {
+        "bCloudAmbientOcclusion": true,
+        "cloudAmbientOcclusionExtent": 1,
+        "intensity": 0.10000000149011612,
+        "bAffectReflection": false
+      },
+      "target": {
+        "bCloudAmbientOcclusion": false,
+        "cloudAmbientOcclusionExtent": 150,
+        "intensity": 1,
+        "bAffectReflection": true
+      }
+    },
+    {
+      "class": "ExponentialHeightFogComponent",
+      "ref": {
+        "refPath": "/Game/VRTemplate__/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.ExponentialHeightFog_1.HeightFogComponent0"
+      },
+      "before": {
+        "fogDensity": 0.006750000175088644,
+        "fogHeightFalloff": 0.24887500703334808,
+        "secondFogData": {
+          "fogDensity": 0,
+          "fogHeightFalloff": 0.6477760076522827,
+          "fogHeightOffset": 17.81551170349121
+        },
+        "fogInscatteringLuminance": {
+          "r": 0.44270798563957214,
+          "g": 1,
+          "b": 0.9320350289344788,
+          "a": 1
+        },
+        "directionalInscatteringStartDistance": 22883.533203125,
+        "fogMaxOpacity": 0.17759999632835388,
+        "startDistance": 4160,
+        "fogCutoffDistance": 100000,
+        "bEnableVolumetricFog": true,
+        "volumetricFogScatteringDistribution": 0,
+        "volumetricFogExtinctionScale": 0.5355989933013916
+      },
+      "target": {
+        "fogDensity": 0.019999999552965164,
+        "fogHeightFalloff": 0.20000000298023224,
+        "secondFogData": {
+          "fogDensity": 0,
+          "fogHeightFalloff": 0.20000000298023224,
+          "fogHeightOffset": 0
+        },
+        "fogInscatteringLuminance": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "directionalInscatteringStartDistance": 10000,
+        "fogMaxOpacity": 1,
+        "startDistance": 0,
+        "fogCutoffDistance": 0,
+        "bEnableVolumetricFog": false,
+        "volumetricFogScatteringDistribution": 0.20000000298023224,
+        "volumetricFogExtinctionScale": 1
+      }
+    },
+    {
+      "class": "SkyAtmosphereComponent",
+      "ref": {
+        "refPath": "/Game/VRTemplate__/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.SkyAtmosphere_0.SkyAtmosphereComponent"
+      },
+      "before": {
+        "atmosphereHeight": 71.40223693847656,
+        "multiScatteringFactor": 0.9884799718856812
+      },
+      "target": {
+        "atmosphereHeight": 60,
+        "multiScatteringFactor": 1
+      }
+    },
+    {
+      "class": "VolumetricCloudComponent",
+      "ref": {
+        "refPath": "/Game/VRTemplate__/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.VolumetricCloud_0.VolumetricCloudComponent"
+      },
+      "before": {
+        "layerBottomAltitude": 4,
+        "tracingStartMaxDistance": 500,
+        "skyLightCloudBottomOcclusion": 1,
+        "viewSampleCountScale": 2,
+        "shadowTracingDistance": 6.997531890869141
+      },
+      "target": {
+        "layerBottomAltitude": 5,
+        "tracingStartMaxDistance": 350,
+        "skyLightCloudBottomOcclusion": 0.5,
+        "viewSampleCountScale": 1,
+        "shadowTracingDistance": 15
+      }
+    },
+    {
+      "class": "PostProcessVolume",
+      "ref": {
+        "refPath": "/Game/VRTemplate__/Maps/VRTemplateMap.VRTemplateMap:PersistentLevel.PostProcessVolume_0"
+      },
+      "before": {
+        "bEnabled": true
+      },
+      "target": {
+        "bEnabled": false
+      }
+    }
+  ]
+}
