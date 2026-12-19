@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Старт.md",
+                "file": "Проекты MCP/Colonizers/Инвентарь.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_Старт"
+              "title": "Инвентарь"
             }
           }
         ]
@@ -190,7 +190,15 @@
   },
   "active": "9fbeffe69ef53267",
   "lastOpenFiles": [
+    "Проекты MCP/Colonizers/Тактический_контекст.md",
     "План.md",
-    "00_Старт.md"
+    "00_Старт.md",
+    "Инструменты MCP/Работа с Blueprint.md",
+    "Проекты MCP/Colonizers/Инвентарь.md",
+    "Проекты MCP/Colonizers/00_Проект.md",
+    "Проекты MCP/Colonizers",
+    "Проекты MCP",
+    "Инструменты MCP/Реестр инструментов.md",
+    "Инструменты MCP"
   ]
 }
