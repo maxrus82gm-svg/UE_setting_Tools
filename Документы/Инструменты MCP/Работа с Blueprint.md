@@ -1,7 +1,7 @@
 # Работа с Blueprint через MCP
 
-[[Реестр инструментов]] · [[Инвентарь]]
+[Реестр инструментов](https://github.com/maxrus82gm-svg/UE_setting_Tools/blob/GPT/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%20MCP/%D0%A0%D0%B5%D0%B5%D1%81%D1%82%D1%80%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2.md) · [Инвентарь](https://github.com/maxrus82gm-svg/UE_setting_Tools/blob/GPT/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B%20MCP/Colonizers/%D0%98%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D1%8C.md)
 
-GitHub: [Реестр инструментов](Реестр%20инструментов.md).
+GitHub: [Реестр инструментов](https://github.com/maxrus82gm-svg/UE_setting_Tools/blob/GPT/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%20MCP/%D0%A0%D0%B5%D0%B5%D1%81%D1%82%D1%80%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2.md).
 
 UE 5.9.0-61469031. Проверено чтение графов персонажа и автомобиля через `BlueprintToolsets.BlueprintDslToolset.Read` с `assetPath`. `Docs` возвращает грамматику, `Schema` — схему ноды, `FindNodeReferences` — поиск ссылок на ноды. `Edit` требует актуальный revision и точные замены; `Write` поддерживает транзакционную запись. Практическое удаление не подтверждено: предыдущий вызов заблокирован до исполнения. Не считать обнаруженные операции проверенными. Общий перечень и статусы — в реестре.
