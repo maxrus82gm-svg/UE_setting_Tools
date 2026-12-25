@@ -14,9 +14,9 @@
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
   "centerStrength": 0.400585365853659,
-  "repelStrength": 14.645444342414,
+  "repelStrength": 8.26146341463415,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.9999999999999984,
+  "scale": 1.401982897776097,
   "close": false
 }
